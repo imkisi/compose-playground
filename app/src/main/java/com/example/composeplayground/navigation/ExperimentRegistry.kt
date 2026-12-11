@@ -1,11 +1,13 @@
 package com.example.composeplayground.navigation
 
+import com.example.composeplayground.code_screen.experiments.AudioSynthCodeSnippet
 import com.example.composeplayground.code_screen.experiments.GyroHoloCardCodeSnippet
 import com.example.composeplayground.code_screen.experiments.MagneticGridCodeSnippet
 import com.example.composeplayground.code_screen.experiments.OrbitalNodesCodeSnippet
 import com.example.composeplayground.code_screen.experiments.SpotlightBlurCodeSnippet
 import com.example.composeplayground.code_screen.experiments.WaterRippleCodeSnippet
 import com.example.composeplayground.core.model.PlaygroundExperiment
+import com.example.composeplayground.preview_screen.experiments.AudioSynthPreview
 import com.example.composeplayground.preview_screen.experiments.GyroHoloCardPreview
 import com.example.composeplayground.preview_screen.experiments.MagneticGridPreview
 import com.example.composeplayground.preview_screen.experiments.OrbitalNodesPreview
@@ -58,6 +60,15 @@ object ExperimentRegistry {
             description = "Lensa bokeh progresif berbasis shader GPU yang memfokuskan area di bawah jari pengguna.",
             sourceCode = SpotlightBlurCodeSnippet,
             previewContent = { SpotlightBlurPreview() }
+        ),
+        PlaygroundExperiment(
+            id = "audio_synth",
+            indexLabel = "EXP // 06",
+            title = "Audio Waveform Synthesizer",
+            tag = "AUDIO TRACK + CANVAS",
+            description = "Osilator gelombang sinus PCM real-time dengan visualisasi osiloskop harmonik interaktif.",
+            sourceCode = AudioSynthCodeSnippet,
+            previewContent = { AudioSynthPreview() }
         )
     )
 }
